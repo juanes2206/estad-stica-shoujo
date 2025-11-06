@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estadísticas de Personaje - Shoujo Paradise</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <div class="stats-card">
+            <!-- Header con información del personaje -->
+            <div class="character-header">
+                <div class="character-avatar">
+                    <div class="avatar-icon">👗</div>
+                    <div class="level-badge">Nv. 25</div>
+                </div>
+                <div class="character-info">
+                    <h1 class="character-name">Yukari Hayasaka</h1>
+                    <p class="character-anime">Paradise Kiss</p>
+                    <div class="character-tags">
+                        <span class="tag">Moda</span>
+                        <span class="tag">Diseño</span>
+                        <span class="tag">Romance</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Estadísticas principales -->
+            <div class="stats-section">
+                <h2 class="section-title">
+                    <i class="fas fa-chart-bar"></i>
+                    Estadísticas Principales
+                </h2>
+                
+                <div class="stats-grid">
+                    <!-- Estadística 1 -->
+                    <div class="stat-item">
+                        <div class="stat-header">
+                            <div class="stat-icon">💖</div>
+                            <span class="stat-name">Encanto</span>
+                        </div>
+                        <div class="stat-controls">
+                            <button class="control-btn minus-btn" data-stat="charm">
+                                <i class="fas fa-minus"></i>
+                            </button>
+                            <div class="stat-value" id="charm-value">85</div>
+                            <button class="control-btn plus-btn" data-stat="charm">
+                                <i class="fas fa-plus"></i>
+                            </button>
+                        </div>
+                        <div class="stat-bar">
+                            <div class="stat-progress" id="charm-bar" style="width: 85%;"></div>
+                        </div>
+                    </div>
+
+                    <!-- Estadística 2 -->
+                    <div class="stat-item">
+                        <div class="stat-header">
+                            <div class="stat-icon">🎨</div>
+                            <span class="stat-name">Creatividad</span>
+                        </div>
+                        <div class="stat-controls">
+                            <button class="control-btn minus-btn" data-stat="creativity">
+                                <i class="fas fa-minus"></i>
+                            </button>
+                            <div class="stat-value" id="creativity-value">92</div>
+                            <button class="control-btn plus-btn" data-stat="creativity">
+                                <i class="fas fa-plus"></i>
+                            </button>
+                        </div>
+                        <div class="stat-bar">
+                            <div class="stat-progress" id="creativity-bar" style="width: 92%;"></div>
+                        </div>
+                    </div>
+
+                    <!-- Estadística 3 -->
+                    <div class="stat-item">
+                        <div class="stat-header">
+                            <div class="stat-icon">💪</div>
+                            <span class="stat-name">Determinación</span>
+                        </div>
+                        <div class="stat-controls">
+                            <button class="control-btn minus-btn" data-stat="determination">
+                                <i class="fas fa-minus"></i>
+                            </button>
+                            <div class="stat-value" id="determination-value">78</div>
+                            <button class="control-btn plus-btn" data-stat="determination">
+                                <i class="fas fa-plus"></i>
+                            </button>
+                        </div>
+                        <div class="stat-bar">
+                            <div class="stat-progress" id="determination-bar" style="width: 78%;"></div>
+                        </div>
+                    </div>
+
+                    <!-- Estadística 4 -->
+                    <div class="stat-item">
+                        <div class="stat-header">
+                            <div class="stat-icon">🌟</div>
+                            <span class="stat-name">Elegancia</span>
+                        </div>
+                        <div class="stat-controls">
+                            <button class="control-btn minus-btn" data-stat="elegance">
+                                <i class="fas fa-minus"></i>
+                            </button>
+                            <div class="stat-value" id="elegance-value">88</div>
+                            <button class="control-btn plus-btn" data-stat="elegance">
+                                <i class="fas fa-plus"></i>
+                            </button>
+                        </div>
+                        <div class="stat-bar">
+                            <div class="stat-progress" id="elegance-bar" style="width: 88%;"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Estadísticas secundarias -->
+            <div class="stats-section">
+                <h2 class="section-title">
+                    <i class="fas fa-star"></i>
+                    Habilidades Especiales
+                </h2>
+                
+                <div class="secondary-stats">
+                    <div class="secondary-stat">
+                        <span class="secondary-name">Diseño de Modas</span>
+                        <div class="secondary-controls">
+                            <button class="sec-btn minus-btn" data-stat="fashion">
+                                <i class="fas fa-minus"></i>
+                            </button>
+                            <span class="secondary-value" id="fashion-value">95</span>
+                            <button class="sec-btn plus-btn" data-stat="fashion">
+                                <i class="fas fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="secondary-stat">
+                        <span class="secondary-name">Expresión Artística</span>
+                        <div class="secondary-controls">
+                            <button class="sec-btn minus-btn" data-stat="art">
+                                <i class="fas fa-minus"></i>
+                            </button>
+                            <span class="secondary-value" id="art-value">87</span>
+                            <button class="sec-btn plus-btn" data-stat="art">
+                                <i class="fas fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="secondary-stat">
+                        <span class="secondary-name">Intuición Estética</span>
+                        <div class="secondary-controls">
+                            <button class="sec-btn minus-btn" data-stat="intuition">
+                                <i class="fas fa-minus"></i>
+                            </button>
+                            <span class="secondary-value" id="intuition-value">90</span>
+                            <button class="sec-btn plus-btn" data-stat="intuition">
+                                <i class="fas fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Resumen y acciones -->
+            <div class="stats-summary">
+                <div class="total-stats">
+                    <div class="total-item">
+                        <span class="total-label">Puntuación Total</span>
+                        <span class="total-value" id="total-score">615</span>
+                    </div>
+                    <div class="total-item">
+                        <span class="total-label">Estadísticas Modificadas</span>
+                        <span class="total-value" id="modified-stats">0</span>
+                    </div>
+                </div>
+                
+                <div class="action-buttons">
+                    <button class="reset-btn" id="resetBtn">
+                        <i class="fas fa-redo"></i>
+                        Reiniciar Estadísticas
+                    </button>
+                    <button class="save-btn" id="saveBtn">
+                        <i class="fas fa-save"></i>
+                        Guardar Cambios
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Elementos decorativos -->
+        <div class="decoration">
+            <div class="bubble bubble-1">✨</div>
+            <div class="bubble bubble-2">🌸</div>
+            <div class="bubble bubble-3">🎀</div>
+            <div class="bubble bubble-4">💫</div>
+            <div class="bubble bubble-5">🌺</div>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
